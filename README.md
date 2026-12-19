@@ -21,7 +21,7 @@ used by DHS STATcompiler. The notebook downloads it directly, so anyone can chec
 ## Files
 | File | What it is |
 |---|---|
-| `sanitation_analysis.ipynb` | All the Python code: download, cleaning, tables and charts |
+| `Sanitation_analysis.ipynb` | All the Python code: download, cleaning, tables and charts |
 | `dhs_sanitation_raw.csv` | The original data as downloaded from the DHS API |
 | `open_defecation_by_state.csv` | Open defecation by state, 2013/2018/2024, with change |
 | `basic_sanitation_by_state.csv` | Basic sanitation by state, 2013/2018/2024, with change |
@@ -34,7 +34,7 @@ used by DHS STATcompiler. The notebook downloads it directly, so anyone can chec
 2. Install the packages:
    `py -m pip install notebook pandas matplotlib seaborn requests`
 3. Start Jupyter: `py -m notebook`
-4. Open `sanitation_analysis.ipynb` and choose Kernel → Restart Kernel and Run All Cells.
+4. Open `Sanitation_analysis.ipynb` and choose Kernel → Restart Kernel and Run All Cells.
    An internet connection is needed because the data is downloaded from the DHS API.
 
 ## Use of AI
