@@ -180,6 +180,6 @@ Ishola, M. T. (2026). *Household sanitation and open defecation across Nigerian 
 
 ## Use of AI
 
-Claude, an AI assistant by Anthropic, was used to write and debug the Python code, to add the zone, regression, sanitation ladder and quantitative analysis, and to draft this README and the explanatory notes in the notebooks. The layout follows a [project by Okoro Emmanuel Chijioke](https://github.com/EmmanuelChijiokeOkoro/Addressing-maternal-health-and-fertility-disparities-python-analysis).
+Claude, an AI assistant by Anthropic, was used to write and debug the Python code, to add the zone, regression, sanitation ladder and quantitative analysis, and to draft this README and the explanatory notes in the notebooks.
 
 The report in `report/` was written by the author without AI help.
