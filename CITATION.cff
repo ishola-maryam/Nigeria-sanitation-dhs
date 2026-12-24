@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+authors:
+  - family-names: Ishola
+    given-names: Maryam Tinuola
+title: "Household Sanitation and Open Defecation across Nigerian States, 2013-2024"
+version: "1.0"
+date-released: "2026-12-24"
+license: MIT
+abstract: "Code, data and results for a study of how open defecation and basic sanitation changed across Nigeria's 36 states and the FCT, using Nigeria Demographic and Health Survey data for 2013, 2018 and 2024."
+keywords:
+  - open defecation
+  - sanitation
+  - Nigeria
+  - DHS
+  - SDG 6
